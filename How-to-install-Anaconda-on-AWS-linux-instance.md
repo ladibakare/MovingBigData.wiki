@@ -1,0 +1,1 @@
+https://www.eternalsoftsolutions.com/blog/how-to-install-anaconda-on-aws-linux-instance/
