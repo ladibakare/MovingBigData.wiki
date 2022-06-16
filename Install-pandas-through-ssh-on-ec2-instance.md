@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/19580038/how-to-install-pandas-through-ssh-on-ec2-instance
