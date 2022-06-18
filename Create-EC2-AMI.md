@@ -1,0 +1,1 @@
+# ****[Create AMI image](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/tkv-create-ami-from-instance.html)****
